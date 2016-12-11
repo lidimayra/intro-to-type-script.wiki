@@ -1,6 +1,8 @@
 ## TypeScript
-TypeScript é um superset do JavaScript. 
+TypeScript é um superset do JavaScript. A ferramenta foi desenvolvida pela Microsoft para auxiliar o desenvolvedor a gerenciar implementações JS de larga escala.
 
+- _design-time tool_;
+- Renderiza JavaScript "puro";
 - Facilita a manutenção e o _debugging_;
 - Auxilia na identificação de erros que não são capturados facilmente em linguagens de scripts;
 
