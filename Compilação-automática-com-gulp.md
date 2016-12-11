@@ -2,7 +2,7 @@
 
 Um JavaScript task runner é uma forma de automatizar diversos processos em JS. Os mais populares são o _gulp_ e o _grunt_.
 
-Seu uso dentro do curso é indicado para automatizar a tarefa de transformar o TypeScript em JavaScript (compilar o arquivo .ts para .js), entretanto, há outras possibilidades, como por exemplo, a concatenação de múltiplos arquivos JS, a minificação com o objetivo de reduzir o tamanho do script.
+Seu uso dentro do curso é indicado para automatizar a tarefa de converter o TypeScript em JavaScript (compilar o arquivo .ts para .js), entretanto, há outras possibilidades, como por exemplo, a concatenação de múltiplos arquivos JS, a minificação com o objetivo de reduzir o tamanho do script.
 
 
 ### Gulp
