@@ -25,3 +25,15 @@ var name: string = 'Anders';
 var isLoaded: boolean = false;
 var pets: string[] = ['Fido', 'Lassie', 'Rover'];
 ```
+
+Os tipos podem ser associados às variáveis através de anotações explícitas como:
+```javascript
+var x: number;
+```
+
+Ou através de inferência de tipos implícita como:
+```javascript
+var x = 1;
+```
+
+Que infere o tipo de `x` ao tipo primitivo `Number`, dado que este é o tipo do valor utilizado para inicializar `x`.
