@@ -6,3 +6,5 @@ Funções TypeScript podem ser definidas de diferentes formas:
    * Especialmente úteis para manipular eventos.
 - Funções de Classes
    * As classes são introduzidas ao JS através do TypeScript e podem ser utilizadas para definir métodos.
+
+[Exemplos de uso](https://github.com/lidimayra/intro-to-type-script/blob/168eba8e9ff944b06bd54cb00250882cfc19fe3a/typescript/m4-functions.ts)
