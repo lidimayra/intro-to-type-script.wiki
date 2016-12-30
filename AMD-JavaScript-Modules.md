@@ -31,9 +31,19 @@ O que o `requirejs(['init'])` faz é rodar o módulo `init`, que por sua vez, ac
 
 Exemplo do arquivo `init.ts`
 ```typescript
+// Importa o módulo helloAMD (que na realidade é um arquivo .ts) e associa um alias
+// É similar a forma de importação de um módulo interno. A diferença é que neste caso, é
+// o arquivo inteiro.
 import myAMDModule = require('helloAMD');
 
+// Agora myAMDModule passa a ser o módulo
 (() => {
     var hello = new myAMDModule.Hello();
 })();
+```
+
+Exemplo do arquivo `helloAMD.ts`
+```typescript
+export class Hello { ... }
+export class World { ... }
 ```
