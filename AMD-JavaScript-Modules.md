@@ -21,3 +21,10 @@ require.config({
 });
 requirejs['init'];
 ```
+
+O `require.js` insere um objeto `require` no escopo global, desta forma é possível chamar `require.config`.
+`baseUrl` informa onde os módulos se encontram.
+
+Neste caso, ao carregar o `data-main`, este `main` é visto como um módulo externo. Ao ser parseado, será possível localizar os demais módulos.
+
+O que o `requirejs(['init'])` faz é rodar este módulo, que por sua vez, aciona os outros.
