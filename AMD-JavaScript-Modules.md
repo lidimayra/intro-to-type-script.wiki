@@ -27,4 +27,13 @@ O `require.js` insere um objeto `require` no escopo global, desta forma é poss�
 
 Neste caso, ao carregar o `data-main`, este `main` é visto como um módulo externo. Ao ser parseado, será possível localizar os demais módulos.
 
-O que o `requirejs(['init'])` faz é rodar este módulo, que por sua vez, aciona os outros.
+O que o `requirejs(['init'])` faz é rodar o módulo `init`, que por sua vez, aciona os outros.
+
+Exemplo do arquivo `init.ts`
+```typescript
+import myAMDModule = require('helloAMD');
+
+(() => {
+    var hello = new myAMDModule.Hello();
+})();
+```
